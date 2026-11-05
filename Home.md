@@ -8,14 +8,14 @@ Choose a language. The two guides are separate pages.
 
 | | |
 |---|---|
-| **English** | [Overview](Overview) · [Installation](Installation) · [Capturing the screen](Capturing-the-screen) · [Editing and annotation](Editing-and-annotation) · [Grabbing text](Grabbing-text) · [Recording](Recording) · [Library and files](Library-and-files) · [Settings and languages](Settings-and-languages) · [Automation](Automation) · [Keyboard shortcuts](Keyboard-shortcuts) |
-| **العربية** | [نظرة عامة](Arabic-overview) · [التثبيت](Arabic-installation) · [التقاط الشاشة](Arabic-capturing) · [المحرر والتعليقات](Arabic-editing) · [استخراج النص](Arabic-grabbing-text) · [تسجيل الشاشة](Arabic-recording) · [المكتبة والملفات](Arabic-library) · [الإعدادات واللغات](Arabic-settings) · [الأتمتة](Arabic-automation) · [اختصارات لوحة المفاتيح](Arabic-shortcuts) |
+| **English** | [Overview](Overview) · [Installation](Installation) · [Capturing the screen](Capturing-the-screen) · [Editing and annotation](Editing-and-annotation) · [Grabbing text](Grabbing-text) · [Recording](Recording) · [AI tutorial](AI-tutorial) · [Library and files](Library-and-files) · [Settings and languages](Settings-and-languages) · [Automation](Automation) · [Keyboard shortcuts](Keyboard-shortcuts) |
+| **العربية** | [نظرة عامة](Arabic-overview) · [التثبيت](Arabic-installation) · [التقاط الشاشة](Arabic-capturing) · [المحرر والتعليقات](Arabic-editing) · [استخراج النص](Arabic-grabbing-text) · [تسجيل الشاشة](Arabic-recording) · [شرح بالذكاء الاصطناعي](Arabic-ai-tutorial) · [المكتبة والملفات](Arabic-library) · [الإعدادات واللغات](Arabic-settings) · [الأتمتة](Arabic-automation) · [اختصارات لوحة المفاتيح](Arabic-shortcuts) |
 
 ## English
 
 ![The screenIt capture bar](https://raw.githubusercontent.com/wiki/Busbar2297/screenit/images/capture-bar.png)
 
-screenIt 0.2.2 runs on 64-bit Windows 10 (version 1903 or later) and Windows 11. Download the installer or the portable zip from [Releases](https://github.com/Busbar2297/screenit/releases).
+screenIt 0.2.14 runs on 64-bit Windows 10 (version 1903 or later) and Windows 11. Download the installer or the portable zip from [Releases](https://github.com/Busbar2297/screenit/releases). The **AI tutorial** tile is an alpha feature and is still being tested. The guide is [AI tutorial](AI-tutorial).
 
 [Open the English guide](Overview)
 
@@ -23,7 +23,7 @@ screenIt 0.2.2 runs on 64-bit Windows 10 (version 1903 or later) and Windows 11.
 
 ![شريط الالتقاط في screenIt بالعربية](https://raw.githubusercontent.com/wiki/Busbar2297/screenit/images/capture-bar-ar.png)
 
-screenIt برنامج أصلي لويندوز يلتقط الشاشة ويعلّق على الصورة ويستخرج النص ويسجّل الفيديو. الواجهة العربية من اليمين إلى اليسار.
+screenIt برنامج أصلي لويندوز يلتقط الشاشة ويعلّق على الصورة ويستخرج النص ويسجّل الفيديو. الواجهة العربية من اليمين إلى اليسار. مربّع **AI tutorial** ميزة تجريبية وما زالت تحت الاختبار. الدليل: [شرح بالذكاء الاصطناعي](Arabic-ai-tutorial).
 
 [افتح الدليل العربي](Arabic-overview)
 

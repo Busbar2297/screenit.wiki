@@ -8,14 +8,15 @@ screenIt captures a region, a window or the whole screen, keeps the result edita
 
 ## What you can do from the window
 
-The application is a single window with four views.
+The application is a single window with five views.
 
 | View | What it is for |
 |---|---|
-| **Capture bar** | The compact launcher. Capture, record, full screen, grab text, paste, library, settings, and the last capture. |
+| **Capture bar** | The compact launcher. Capture, record, full screen, scrolling, grab text, paste, library, the experimental AI tutorial, settings, and the last capture. |
 | **Editor** | Annotate the open image, copy it, export a PNG, or save an editable `.scit` project. |
 | **Library** | Everything you have captured, grouped by day, with search. |
 | **Settings** | Language, behaviour after a capture, recording quality, and text recognition. |
+| **AI tutorial** | An alpha screen. A local model plans a task on the live app, then screenIt records it. Still being tested. See [AI tutorial](AI-tutorial). |
 
 Closing the window does not quit. screenIt stays in the notification area so **Print Screen** keeps working. **Quit** in the tray menu exits. Starting screenIt again while it is already running brings the existing window forward. A second copy does not start.
 
@@ -31,7 +32,7 @@ Closing the window does not quit. screenIt stays in the notification area so **P
 
 ## What this version puts in the interface
 
-Version 0.2.2 exposes the capture bar, the editor tools, recording, the library, settings, and text recognition directly. Further operations — scrolling capture, image effects, smart redaction, background removal, and video trim/cut/combine — are real commands on the same engine, reached from `screenit-cli` or the automation channel. They are documented in [Automation](Automation), not as buttons.
+Version 0.2.14 puts the capture bar, scrolling capture, the editor, recording, the library, settings, text recognition, and the experimental AI tutorial in the window. Image effects, smart redaction, background removal, and video trim/cut/combine are commands on the same engine, reached from `screenit-cli` or the automation channel. They are documented in [Automation](Automation), not as buttons.
 
 ## Where to go next
 
@@ -42,6 +43,7 @@ Version 0.2.2 exposes the capture bar, the editor tools, recording, the library,
 | Draw on an image | [Editing and annotation](Editing-and-annotation) |
 | Copy text off the screen | [Grabbing text](Grabbing-text) |
 | Record video with sound | [Recording](Recording) |
+| Have a local model record a tutorial | [AI tutorial](AI-tutorial) |
 | Find an older capture | [Library and files](Library-and-files) |
 | Change language or OCR | [Settings and languages](Settings-and-languages) |
 | Drive screenIt from a script | [Automation](Automation) |
